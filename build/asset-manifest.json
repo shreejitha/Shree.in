@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/Shree.in/static/css/main.f41abcbc.css",
+    "main.js": "/Shree.in/static/js/main.f49714a2.js",
+    "static/media/my-photo.jpg": "/Shree.in/static/media/my-photo.c9f36f02af052023cd3a.jpg",
+    "static/media/project2.jpg": "/Shree.in/static/media/project2.f53bdd240ee5667bb309.jpg",
+    "static/media/project1.jpg": "/Shree.in/static/media/project1.96c57e524e01d0e3883a.jpg",
+    "static/media/resume.pdf": "/Shree.in/static/media/resume.b7588036f53296010f6e.pdf",
+    "index.html": "/Shree.in/index.html",
+    "main.f41abcbc.css.map": "/Shree.in/static/css/main.f41abcbc.css.map",
+    "main.f49714a2.js.map": "/Shree.in/static/js/main.f49714a2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f41abcbc.css",
+    "static/js/main.f49714a2.js"
+  ]
+}
